@@ -1,4 +1,4 @@
-# Welcome to the Node-City wiki!
+# Bienvenido a la wiki de Node City!
 
 Este proyecto toma como base el Battle City de NES
 
@@ -39,11 +39,11 @@ la vez, es decir que un tanque puede volver a disparar solamente si el disparo p
 El nivel de disparo se resetea cada vez que el PJ pierde una vida.         
 
 ### Power Ups
-| # | Granada  |  Destruye a todos los enemigos en pantalla. Hay penalización de puntaje|                                                                                                                                                                                  
-|:-:|:--------:|----- ------------------------------------------------------------------|
-| # |  Casco  |   Campo de fuerza temporal similar a cuando el PJ spawnea. (Inmunidad)|
-|#|  Pala  |   Convierte de manera temporal las paredes de ladrillos en paredes metálicas alrededor de la base. Si las mismas están rotas las repara |
-| # |   Estrella   |   Aumenta el poder de disparo un nivel  |
-| # |   Tank   |   Gives an extra life.   The only other way to earn an extra life is to score 20,000 points.                                                                                                                                                                                                                                                                                                                                     |
-| # |  Timer   |   The timer power-up temporarily freezes time, stopping all enemy tanks' movement.   Tip: enables the ability to harmlessly approach every tank and destroy them.                                                                                                                                                                                                                                                                |
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Grenade.png) | Granada  |  Destruye a todos los enemigos en pantalla. Hay penalización de puntaje|                                                                                                                                                                                  
+|:-:|:--------:|:-----------------------------------------------------------------------:|
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Helmet.png)|  Casco  |   Campo de fuerza temporal similar a cuando el PJ spawnea. (Inmunidad)|
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Shovel.png)|  Pala  |   Convierte de manera temporal las paredes de ladrillos en paredes metálicas alrededor de la base. Si las mismas están rotas las repara |
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Star.png)|   Estrella   |   Aumenta el poder de disparo un nivel  |
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Tank.png) |   Tanque  |   Te da una vida extra. (También se puede conseguir una vida si se llega los 20.000 puntos)|
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Timer.png)|  Temporizador   |   Congela el tiempo, deteniendo el movimiento de todos los enemigos.|
 
