@@ -47,3 +47,12 @@ El nivel de disparo se resetea cada vez que el PJ pierde una vida.
 | ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Tank.png) |   Tanque  |   Te da una vida extra. (También se puede conseguir una vida si se llega los 20.000 puntos)|
 | ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/power_ups/Battle_City_Powerup_Timer.png)|  Temporizador   |   Congela el tiempo, deteniendo el movimiento de todos los enemigos.|
 
+### Enviroment
+
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/enviroment/Battle_City_bricks.png) | Pared ladrillo | Bloquea el pase de tanques y balas. Se puede destruir con 4 disparos (o dos tenendo 3 estrellas). |
+|:-:|-|-|
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/enviroment/Battle_City_wall.png) | Pared acero | Bloquea el pase de tanques y balas completamente. Solo puede destruirse con dos golpes si se tiene nivel 3 de disparo|
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/enviroment/Battle_City_trees.png) | Arboles | Puede ser atravesado pero ofusca la visión de lo que está debajo.|
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/enviroment/Battle_City_water.png) | Agua | No puede ser atravesado por tanques pero si por las balas.
+| ![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/enviroment/Battle_City_ice.png) | Hielo | Puede ser atravesado pero es imposible frenarse en el mismo tile ya que el tanque está siendo deslizado. Dificulta ver balas
+
