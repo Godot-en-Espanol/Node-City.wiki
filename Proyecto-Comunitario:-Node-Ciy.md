@@ -29,5 +29,21 @@ Existen 4 tipos de tanques:
 Si un tanque parpadea con una luz roja, al destruirlo se dropea un power-up de manera aleatoria por el mapa
 
 ### Disparos
-Los disparos pueden cancelarse entre sí y además de destruir enemigos pueden destruir paredes de ladrillos. Es posible realizar un disparo a la vez, es decir que un tanque puede volver a disparar solamente si el disparo previo fue consumido al chocar con algo.
+Los disparos pueden cancelarse entre sí y además de destruir enemigos pueden destruir paredes de ladrillos. Es posible realizar un disparo a 
+la vez, es decir que un tanque puede volver a disparar solamente si el disparo previo fue consumido al chocar con algo.
+#### Niveles de disparo (Condecoración)
+* Sin rango
+* Una estrella: Los disparos igualan la velocidad de un Power Tank.
+* Dos estrellas: Aumenta la cantidad de balas en pantalla a dos.
+* Tres estrellas: Los disparos pueden destruir paredes metálicas y son doblemente efectivas con paredes de ladrillos (antes se requería 4 disparos para destruir completamente una pared de ladrillos).
+El nivel de disparo se resetea cada vez que el PJ pierde una vida.         
+
+### Power Ups
+| # | Granada  |  Destruye a todos los enemigos en pantalla. Hay penalización de puntaje|                                                                                                                                                                                  
+|:-:|:--------:|----- ------------------------------------------------------------------|
+| # |  Casco  |   Campo de fuerza temporal similar a cuando el PJ spawnea. (Inmunidad)|
+|#|  Pala  |   Convierte de manera temporal las paredes de ladrillos en paredes metálicas alrededor de la base. Si las mismas están rotas las repara |
+| # |   Estrella   |   Aumenta el poder de disparo un nivel  |
+| # |   Tank   |   Gives an extra life.   The only other way to earn an extra life is to score 20,000 points.                                                                                                                                                                                                                                                                                                                                     |
+| # |  Timer   |   The timer power-up temporarily freezes time, stopping all enemy tanks' movement.   Tip: enables the ability to harmlessly approach every tank and destroy them.                                                                                                                                                                                                                                                                |
 
