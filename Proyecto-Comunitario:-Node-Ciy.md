@@ -21,12 +21,12 @@ Los tanques pueden disparar en 4 direcciones. La mayoría requiere un solo dispa
 Existen 4 tipos de tanques:
 | Enemigo |    Nombre   | Puntos | Vidas |  Velocidad Movimiento | Velocidad Disparo |
 |:-------:|:-----------:|:------:|:-----:|:----------:|:----------:|
-|    #    | Basic Tank  |   100  |   1   |  1 (Slow)  |  1 (Slow)  |
-|    #    |  Fast Tank  |   200  |   1   |  3 (Fast)  | 2 (Normal) |
-|    #    | Power Tank  |   300  |   1   | 2 (Normal) |  3 (Fast)  |
-|    #    | Armor Tank  |   400  |   4   | 2 (Normal) | 2 (Normal) |
+|![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/tanks/Battle_City_Tank_Enemy1.png)| Basic Tank  |   100  |   1   |  1 (Lento)  |  1 (Lento)  |
+|![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/tanks/Battle_City_Tank_Enemy2.png)|  Fast Tank  |   200  |   1   |  3 (Rápido)  | 2 (Normal) |
+|![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/tanks/Battle_City_Tank_Enemy3.png)| Power Tank  |   300  |   1   | 2 (Normal) |  3 (Rápido)  |
+|![](https://github.com/Godot-en-Espanol/Node-City/blob/main/wiki/resources/tanks/Battle_City_Tank_Enemy4.png)| Armor Tank  |   400  |   4   | 2 (Normal) | 2 (Normal) |
 
-Si un tanque tiene una luz roja, al destruirlo se dropea un power-up de manera aleatoria por el mapa
+Si un tanque parpadea con una luz roja, al destruirlo se dropea un power-up de manera aleatoria por el mapa
 
 ### Disparos
 Los disparos pueden cancelarse entre sí y además de destruir enemigos pueden destruir paredes de ladrillos. Es posible realizar un disparo a la vez, es decir que un tanque puede volver a disparar solamente si el disparo previo fue consumido al chocar con algo.
